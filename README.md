@@ -23,7 +23,7 @@ This release represents a snapshot of the original project, not a promise of ong
 | Detail | Information |
 |---|---|
 | Project | Legendary Roleplay |
-| Release | The Vintage |
+| Release | The Vintage(v2.5) |
 | Platform | GTA: San Andreas Multiplayer |
 | Framework | SA-MP |
 | Language | Pawn |
@@ -53,7 +53,7 @@ Additional server files and resources are included in the repository.
 ## Technology Stack
 
 - **SA-MP:** Multiplayer server platform.
-- **Pawn:** Gamemode and filterscript scripting language.
+- **Pawn:** Gamemode and filterscript, scripting language.
 - **MySQL:** Persistent database storage.
 - **SA-MP Plugins:** Extended server functionality and native integrations.
 
